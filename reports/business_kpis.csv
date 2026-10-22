@@ -1,0 +1,10 @@
+metric,value
+Total Orders,100000.0
+Delivered Orders,84964.0
+Cancelled Orders,15036.0
+Revenue (non-negative delivered amounts),128676926.0
+Average Order Value,1526.2899403371014
+Cancellation Rate (%),15.036
+Average Delivery Time (minutes),124.9770020243868
+Average Delivery Rating,2.993267736923874
+Average Profit Margin (%),15.000506096699779

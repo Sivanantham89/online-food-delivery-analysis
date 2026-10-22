@@ -1,0 +1,34 @@
+# Online Food Delivery Analysis — Business Findings
+
+## Project Summary
+
+The analysis examined 100,000 online food delivery orders to understand order distribution, cancellation patterns, revenue, and delivery performance.
+
+## Key Findings
+
+1. Hyderabad recorded the highest order volume, with 33,610 orders.
+2. Indian cuisine was the most frequently ordered cuisine, with 33,570 orders.
+3. There were 15,036 cancelled orders, giving an overall cancellation rate of 15.04%.
+4. Late delivery was the most frequently recorded cancellation reason, accounting for 9,064 cancelled orders.
+5. Hyderabad had the highest city-level cancellation rate at 15.11%.
+6. Provisional revenue was ₹128,676,926, excluding negative final amounts from delivered orders.
+7. The average order value for included records was ₹1,526.29.
+8. Mumbai had the highest average delivery time at 125.79 minutes.
+9. The average valid delivery rating was 2.99 out of 5.
+
+## Business Recommendations
+
+- Investigate late deliveries and identify operational bottlenecks.
+- Review delivery performance in cities with higher average delivery times.
+- Examine customer feedback and rating distributions.
+- Investigate negative final amounts and invalid restaurant ratings.
+- Validate cancellation-reason records before using them for operational decisions.
+- Monitor city-level cancellation rates over time to determine whether the differences are meaningful.
+
+## Data Limitations
+
+Some financial values and restaurant ratings are outside expected ranges. Cancellation-reason entries also require validation. Revenue and other affected KPIs should therefore be treated as provisional until data quality checks are completed.
+
+## Conclusion
+
+The project demonstrates how exploratory data analysis, SQL, and an interactive Streamlit dashboard can summarize food delivery operations and highlight areas for further investigation.
